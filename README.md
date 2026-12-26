@@ -1,6 +1,11 @@
 # waste-classifier
 # Organic vs. Recyclable Waste Classifier
 
+## Try it
+[GreenSort AI](https://greensortai.streamlit.app/): upload a photo of one item and see whether the model calls it organic or recyclable.
+
+I tried a few of my own photos as an informal check. I haven't measured accuracy on real-world photos yet.
+
 An image classifier that sorts waste photos into organic (O) or recyclable (R), built with transfer learning in TensorFlow/Keras on Google Colab. Built as a learning project with AI assistance; I'm new to programming and built it to understand how image classification works.
 
 ## Dataset
@@ -28,7 +33,7 @@ Always guessing the majority class would score about 56%.
 
 ## Next steps
 - Fine-tune the last layers of MobileNetV2
-- Test on my own photos of real items
+- Test on a larger set of my own photos
 
 ## Tools
 Python, TensorFlow/Keras, Google Colab
